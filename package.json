@@ -1,0 +1,19 @@
+{
+  "name": "ashwith",
+  "version": "1.0.0",
+  "description": "first app deploying",
+  "keywords": [
+    "node"
+  ],
+  "license": "ISC",
+  "author": "ashwith",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
